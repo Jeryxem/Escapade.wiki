@@ -11,4 +11,15 @@ This main menu screen has four buttons
 * Quit Game
 
 All these buttons can be interacted with and will bring the player to the specified game states.
+
+## 2. Weapons
+To make the game more interesting, I have implemented weapons in the game for the players to use.
+![distinction task 10 2 weapon class](https://user-images.githubusercontent.com/26159217/49147307-520ef000-f33f-11e8-8231-916ddaf205e7.PNG)
+
+There are two types of weapons that can be purchased
+* Normal weapon (as shown above)
+* Super weapon (wider than a normal weapon)
+
+The weapons work on enemy AIs and enemy players as well.
+
  
