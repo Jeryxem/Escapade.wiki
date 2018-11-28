@@ -18,4 +18,3 @@ Objective: Outlive your team member that has gone rogue!
 ## Game Flow
 The diagram below shows the way the program runs:
 ![swe20001 distinction wiki escapade game flow](https://user-images.githubusercontent.com/26159217/49148932-b5028600-f343-11e8-9469-12f01fb6c7c1.png)
-## Gameplay
