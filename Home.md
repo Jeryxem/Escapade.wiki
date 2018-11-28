@@ -10,12 +10,11 @@ There are two modes for the game
 * Two-player mode
 
 ### Single-player mode
-The objective of this mode is to survive waves of enemies swarming around the map by killing them, while surviving the tough terrain on an empty stomach (unless you can find food!)
+Objective: Survive waves of enemies swarming around the map by killing them, while surviving the tough terrain on an empty stomach (unless you can find food!)
 
 ### Two-player mode
-The objective of this mode is to outlive your team member that has gone rogue!
-
+Objective: Outlive your team member that has gone rogue!
 
 ## Game Flow
-
+![swe20001 distinction wiki escapade game flow](https://user-images.githubusercontent.com/26159217/49148932-b5028600-f343-11e8-9469-12f01fb6c7c1.png)
 ## Gameplay
