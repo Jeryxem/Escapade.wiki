@@ -17,8 +17,8 @@ To make the game more interesting, I have implemented weapons in the game for th
 ![distinction task 10 2 weapon class](https://user-images.githubusercontent.com/26159217/49147307-520ef000-f33f-11e8-8231-916ddaf205e7.PNG)
 
 There are two types of weapons that can be purchased
-* Normal weapon (as shown above)
-* Super weapon (wider than a normal weapon)
+* Normal weapon (as shown above), costs 20 mineral points / 30 ammo
+* Super weapon (wider than a normal weapon), costs 30 mineral points / 30 ammo
 
 The weapons work on enemy AIs and enemy players as well.
 
