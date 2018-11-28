@@ -22,4 +22,12 @@ There are two types of weapons that can be purchased
 
 The weapons work on enemy AIs and enemy players as well.
 
+### Controls for Weapons
+Player 1
+1. B to buy normal weapon, Shift + B to buy super weapons
+2. W,A,S,D + V to fire weapon at the specified direction
+
+Player 2
+1. P to buy normal weapon, J + P to buy super weapons
+2. Arrow key + O to fire weapon at the specified direction
  
