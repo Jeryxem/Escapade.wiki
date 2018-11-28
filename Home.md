@@ -10,7 +10,7 @@ There are two modes for the game
 * Two-player mode
 
 ### Single-player mode
-The objective of this mode is to survive waves of enemies swarming around the map by killing them, while surviving the tough terrain and your empty stomach
+The objective of this mode is to survive waves of enemies swarming around the map by killing them, while surviving the tough terrain on an empty stomach (unless you can find food!)
 
 ### Two-player mode
 The objective of this mode is to outlive your team member that has gone rogue!
