@@ -1,8 +1,6 @@
-# Features by Isaac
-
 New features in relation to hunger levels and a timer, as clarified in the project scope, were implemented in the game’s new version. This brought about the addition of new systems that may not have been mentioned in the project’s vision statement – all of which work together to achieve the tasks laid initially, albeit with minor modifications in feature realization.
 
-## Features and rules related to hunger levels:
+# Features and rules related to hunger levels:
 
 * A progress bar representing the player’s energy level starts at 100% when the player initiates a game in Single Player Mode, and slowly decreases automatically as the game keeps running.
 
@@ -22,7 +20,7 @@ New features in relation to hunger levels and a timer, as clarified in the proje
 
 * Transaction requests go through a validation process before being granted. Invalid characters, such as letters or special characters, will be rejected. Decimals are also not valid. Requests for food amounts that cannot be afforded due to lack of mineral points are instantly declined.
 
-## Features related to the timer:
+# Features related to the timer:
 
 The idea to implement a timer was revamped, so that it no longer relies on native Timer objects available in SwinGame, but rather time in general. Though a clock is displayed to help the player measure their performance in every game by looking at how long they were able to stay alive in the mine and how much mineral points they were able to collect in the levels they progress to, it does not directly control the game states.
 
@@ -30,11 +28,11 @@ It is rather the energy (or hunger) progress bar that determines if the player i
 
 By looking at the figures in the bottom panel, the player can then plan their transactions to refill their energy level. The challenge here is therefore to manage the available budget of mineral points to keep energy levels high by purchasing enough food, without running low on points to purchase weapons for defence against enemies.
 
-### Logic for energy levels:
+## Logic for energy levels:
 
 The amount of food to purchase is determined by an energy value in the game, which is modified every time the player reaches a new level. To simulate real life situations, however, the amount of food required to keep energy levels high decreases. That is because the more one trains themselves to survive on low amounts of food, the more they can last for long periods without eating, while maintaining enough energy for basic activities.
 
-## Other enhancements by Isaac
+# Other enhancements by Isaac
 
 * Display of enemies left to destroy at every level
 * Display of weapon type purchased by the player (Single Player mode only)
