@@ -44,3 +44,10 @@ The amount of food to purchase is determined by an energy value in the game, whi
 * Control/restriction of features in Two Player Mode
 * Formatting of the bottom panel and all panels in the sidebar
 
+# Screenshot
+Below is a demonstration of all features at once, highlighted with red rectangles:
+
+![Screenshot of the Escapade game](https://i.ibb.co/WvQ90F2/screenshot.png)
+
+
+
